@@ -1,0 +1,26 @@
+{
+  "editor.formatOnSave": true,
+
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.renderWhitespace": "none"
+  },
+
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.renderWhitespace": "none"
+  },
+
+  "yaml.validate": true,
+
+  "yaml.schemas": {
+    "https://raw.githubusercontent.com/spring-io/sts4-build-pack/mvn/spring-configuration-metadata.json": [
+      "application.yml",
+      "application-*.yml"
+    ]
+  }
+}
